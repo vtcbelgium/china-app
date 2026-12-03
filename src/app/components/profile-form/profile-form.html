@@ -1,0 +1,59 @@
+<div class="card p-4 mb-4">
+
+    <h2 class="text-danger">个人资料</h2>
+    <h4>Personal details</h4>
+
+    <form (submit)="onSubmit($event)">
+
+        <div class="mb-3">
+            <label for="name" class="form-label">
+                姓名 · Name
+            </label>
+
+            <input id="name" type="text" class="form-control" placeholder="Enter your name"
+                [formField]="profileForm.name">
+        </div>
+
+        <div class="mb-3">
+            <label for="birthdate" class="form-label">
+                出生日期 · Birthdate
+            </label>
+
+            <input id="birthdate" type="date" class="form-control" [max]="todayIso" [formField]="profileForm.birthdate">
+
+            @if (profile().birthdate &&
+            !isValidBirthdate(profile().birthdate)) {
+
+            <div class="text-danger mt-2">
+                Birthdate cannot be invalid or in the future.
+            </div>
+            }
+        </div>
+
+        <div class="mb-3">
+            <label for="city" class="form-label">
+                城市 · City
+            </label>
+
+            <input id="city" type="text" class="form-control" placeholder="Enter your city"
+                [formField]="profileForm.city">
+        </div>
+
+        <button type="submit" class="btn btn-success w-100" [disabled]="profileForm().invalid() ||
+            !isValidBirthdate(profile().birthdate)">
+
+            探索 · Discover my fortune
+
+        </button>
+
+    </form>
+
+    @if (submittedProfile(); as user) {
+    <div class="alert alert-success mt-4">
+        <h5>Welcome, {{ user.name }}!</h5>
+        <p>Birthdate: {{ user.birthdate }}</p>
+        <p>City: {{ user.city }}</p>
+    </div>
+    }
+
+</div>

@@ -1,0 +1,30 @@
+h2 {
+  color: var(--china-red);
+}
+
+.fortune-animal {
+  display: block;
+  width: 100px;
+  max-width: 100%;
+  height: auto;
+  margin: 16px auto;
+}
+
+.fortune-quote {
+  font-size: 1.3rem;
+  font-style: italic;
+  color: #555;
+  padding: 25px 10px;
+  line-height: 1.7;
+}
+
+.fortune-button {
+  background: var(--china-red);
+  color: white;
+  padding: 12px;
+}
+
+.fortune-button:hover {
+  background: #701515;
+  color: white;
+}

@@ -1,0 +1,56 @@
+.china-header {
+  background: linear-gradient(120deg, #581216, #991f25);
+  border-bottom: 3px solid var(--china-gold);
+  color: white;
+  padding: 28px 20px;
+}
+
+.header-content {
+  max-width: 1168px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+h1 {
+  color: #e7c77f;
+  font-size: 2.5rem;
+  letter-spacing: 5px;
+  margin-bottom: 8px;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+p {
+  opacity: 0.7;
+  margin: 0;
+}
+
+.clock {
+  text-align: right;
+  color: #e7c77f;
+}
+
+.clock h3 {
+  font-size: 2rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 2px;
+  margin-top: 6px;
+}
+
+@media (max-width: 600px) {
+
+  .header-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .clock {
+    text-align: center;
+  }
+
+}

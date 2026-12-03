@@ -1,0 +1,23 @@
+h2 {
+  color: var(--china-red);
+}
+
+h4 {
+  margin-bottom: 20px;
+}
+
+.share-button {
+  background: var(--china-red);
+  color: white;
+  padding: 12px;
+}
+
+.share-button:hover {
+  background: #701515;
+  color: white;
+}
+
+input {
+  font-size: 0.85rem;
+  background: #f5f5f5;
+}

@@ -1,0 +1,78 @@
+@if (sharedResult; as shared) {
+
+  <div class="card p-4 mb-4 text-center">
+
+    <h2>生肖分享</h2>
+
+    <h4>Shared Chinese Zodiac</h4>
+
+    <h2>
+      {{ shared.element }}
+      {{ shared.animal }}
+    </h2>
+
+    <p>Force: {{ shared.force }}</p>
+
+    <p>Discover your own zodiac above!</p>
+
+  </div>
+
+}
+
+@if (zodiac()) {
+
+  <div class="card p-4 mb-4 text-center">
+
+    <h2>分享</h2>
+
+    <h4>Share your fortune</h4>
+
+    <p>
+      Discover your destiny and share it
+      with your friends.
+    </p>
+
+    <input
+      class="form-control mb-3"
+      [value]="shareUrl()"
+      aria-label="Shareable zodiac link"
+      readonly>
+
+    <button
+      type="button"
+      class="btn share-button mb-3"
+      (click)="copyLink()">
+
+      🔗 Copy link
+
+    </button>
+
+    <a
+      class="btn btn-success"
+      [href]="whatsappUrl()"
+      target="_blank"
+      rel="noopener noreferrer">
+
+      Share via WhatsApp
+
+    </a>
+
+    @if (copied()) {
+
+      <div class="alert alert-success mt-3">
+        Link copied!
+      </div>
+
+    }
+
+    @if (error()) {
+
+      <div class="alert alert-warning mt-3">
+        {{ error() }}
+      </div>
+
+    }
+
+  </div>
+
+}

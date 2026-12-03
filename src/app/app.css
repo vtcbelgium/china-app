@@ -1,0 +1,38 @@
+.dashboard {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  align-items: start;
+}
+
+.dashboard.has-profile {
+  max-width: 1200px;
+}
+
+.dashboard > * {
+  display: block;
+  min-width: 0;
+}
+
+app-share {
+  grid-column: 1 / -1;
+}
+
+footer {
+  text-align: center;
+  padding: 24px;
+  color: #777;
+  font-size: 0.8rem;
+  line-height: 1.8;
+}
+
+@media (min-width: 992px) {
+
+  .dashboard.has-profile {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}

@@ -1,0 +1,55 @@
+@if (result(); as zodiac) {
+
+  <div class="card p-4 mb-4 text-center">
+
+    <h2>生肖 · Chinese Zodiac</h2>
+
+    <img
+  class="zodiac-animal"
+  [src]="'assets/zodiac/' + zodiac.animal.name.toLowerCase() + '.svg'"
+  [alt]="zodiac.animal.name">
+
+    <h1 class="chinese-character">
+      {{ zodiac.animal.chinese }}
+    </h1>
+
+    <h2>
+      {{ zodiac.element }}
+      {{ zodiac.animal.name }}
+    </h2>
+
+    <hr>
+
+    <div class="row">
+
+      <div class="col-6">
+        <p>Age</p>
+        <h4>{{ zodiac.age }}</h4>
+      </div>
+
+      <div class="col-6">
+        <p>Birth year</p>
+        <h4>{{ zodiac.birthYear }}</h4>
+      </div>
+
+      <div class="col-6">
+        <p>Element</p>
+        <h4>{{ zodiac.element }}</h4>
+      </div>
+
+      <div class="col-6">
+        <p>Force</p>
+        <h4>{{ zodiac.force }}</h4>
+      </div>
+
+    </div>
+
+  </div>
+
+} @else if (profile()) {
+
+  <div class="alert alert-warning">
+    Please enter a valid birthdate.
+  </div>
+
+}

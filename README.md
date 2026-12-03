@@ -1,59 +1,92 @@
-# ChinaApp
+# 东方运势 — Chinese Fortune
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+Een responsive Angular-applicatie die gepersonaliseerde weersinformatie en een Chinese horoscoop weergeeft op basis van de naam, geboortedatum en woonplaats van de gebruiker.
 
-## Development server
+## Schoolopdracht
 
-To start a local development server, run:
+- Opleiding: Full Stack AI Automation Developer
+- Onderwijsinstelling: SyntraPXL
+- Opdracht: Dagelijks werk — China
+- Schooljaar: 2026–2027
+
+## Functionaliteiten
+
+- Signal Form voor persoonlijke gegevens
+- Formuliervalidatie
+- Actuele datum en live klok
+- Actuele temperatuur, weersomstandigheden en windsnelheid
+- Geanimeerde weer-GIF's
+- Chinees sterrenbeeld met eigen illustraties
+- Leeftijd en geboortejaar
+- Berekening van de vijf Chinese elementen
+- Yin- en Yang-berekening
+- Willekeurige persoonlijke horoscoop
+- Deelbare URL en WhatsApp-integratie
+- Responsive interface geïnspireerd op WeChat
+
+## Technologieën
+
+- Angular
+- TypeScript
+- Signals
+- Signal Forms
+- Bootstrap
+- HTML en CSS
+- Open-Meteo Geocoding API
+- Open-Meteo Weather API
+- Git en GitHub
+
+## Architectuur
+
+De applicatie bestaat uit zes componenten en vier services.
+
+De ProfileService beheert de persoonlijke gegevens via een gedeeld Signal. De WeatherService haalt externe weersinformatie op. De ZodiacService berekent het Chinese sterrenbeeld, element, Yin/Yang en leeftijd. De FortuneService selecteert een willekeurige spreuk.
+
+De componenten gebruiken dependency injection om deze services te raadplegen. Signals, computed Signals en effects zorgen voor een reactieve gebruikersinterface.
+
+## Zodiac-algoritme
+
+Het algoritme houdt rekening met Chinees Nieuwjaar via de ingebouwde Chinese kalender van JavaScript.
+
+Met de modulo-operator worden het dier, het element en Yin/Yang bepaald volgens de traditionele Chinese kalendercyclus.
+
+De horoscoopteksten zijn bedoeld als entertainment.
+
+## Installatie
 
 ```bash
+npm install
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Open http://localhost:4200 in de browser.
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Automatische tests
 
 ```bash
-ng generate component component-name
+ng test --watch=false
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+## Productiebuild
 
 ```bash
 ng build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+De statische productieversie wordt gegenereerd in de dist-map.
 
-## Running unit tests
+## Privacy
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+Er is geen database of gebruikersaccount nodig. De naam en geboortedatum worden lokaal verwerkt. De ingevoerde stad wordt gebruikt voor de externe weer-API's.
 
-```bash
-ng test
-```
+De deelbare URL bevat uitsluitend het sterrenbeeld, element en Yin/Yang.
 
-## Running end-to-end tests
+## Bronnen
 
-For end-to-end (e2e) testing, run:
+- https://angular.dev
+- https://getbootstrap.com
+- https://open-meteo.com
 
-```bash
-ng e2e
-```
+## AI-assistentie
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+AI werd gebruikt als begeleidend hulpmiddel bij de ontwikkeling, uitleg van programmeerconcepten, vormgeving, debugging en testen.

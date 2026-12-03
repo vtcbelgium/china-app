@@ -1,0 +1,53 @@
+@if (profile()) {
+
+  <div class="card p-4 mb-4 text-center">
+
+    <h2>天气 · Weather</h2>
+
+    @if (loading()) {
+      <p>Loading weather...</p>
+    }
+
+    @if (error()) {
+      <div class="alert alert-danger">
+        {{ error() }}
+      </div>
+    }
+
+    @if (weather(); as data) {
+
+      <h4>📍 {{ data.city }}</h4>
+
+      <picture>
+
+        <source
+          media="(prefers-reduced-motion: reduce)"
+          [srcset]="'assets/weather/' + weatherImage() + '.png'">
+
+        <img
+          class="weather-animation"
+          [src]="'assets/weather/' + weatherImage() + '.gif'"
+          [alt]="condition().text">
+
+      </picture>
+
+      <h1 class="display-4">
+        {{ data.temperature }}°C
+      </h1>
+
+      <h4>{{ condition().text }}</h4>
+
+      <p>💨 Wind: {{ data.windSpeed }} km/h</p>
+
+      <small>
+        Weather data by
+        <a href="https://open-meteo.com/">
+          Open-Meteo
+        </a>
+      </small>
+
+    }
+
+  </div>
+
+}

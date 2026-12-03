@@ -1,0 +1,25 @@
+<header class="china-header">
+
+  <div class="header-content">
+
+    <div class="brand">
+      <h1>东方运势</h1>
+      <h2>Chinese Fortune</h2>
+      <p>Discover your destiny</p>
+    </div>
+
+    <div class="clock">
+
+      <div>
+        {{ currentTime() | date:'EEEE, dd MMMM yyyy' }}
+      </div>
+
+      <h3>
+        {{ currentTime() | date:'HH:mm:ss' }}
+      </h3>
+
+    </div>
+
+  </div>
+
+</header>

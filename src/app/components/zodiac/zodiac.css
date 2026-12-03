@@ -1,0 +1,27 @@
+.zodiac-animal {
+  display: block;
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+  margin: 20px auto;
+  padding: 0;
+}
+
+.chinese-character {
+  color: var(--china-red);
+  font-size: 4rem;
+}
+
+h4 {
+  color: var(--china-red);
+  font-weight: bold;
+}
+
+.col-6 {
+  padding: 15px;
+}
+
+p {
+  color: #777;
+  margin-bottom: 5px;
+}

@@ -1,1 +1,62 @@
-/* You can add global styles to this file, and also import other style files */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+:root {
+  --china-red: #991f25;
+  --china-gold: #d4af37;
+  --wechat-green: #07c160;
+  --background: #f1f0eb;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: #252525;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.card {
+  border: 1px solid #e8e4dc;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+  margin-bottom: 0 !important;
+}
+
+.card h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.form-control {
+  padding: 12px;
+  border-radius: 8px;
+  border-color: #dedede;
+}
+
+.form-control:focus {
+  border-color: var(--china-gold);
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15);
+}
+
+.btn {
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.btn-success {
+  background: var(--wechat-green);
+  border-color: var(--wechat-green);
+}
+
+.btn-success:hover {
+  background: #05994c;
+  border-color: #05994c;
+}
+
+a {
+  color: var(--china-red);
+}
+
+* {
+  box-sizing: border-box;
+}

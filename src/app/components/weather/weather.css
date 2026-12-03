@@ -1,0 +1,8 @@
+.weather-animation {
+  display: block;
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  margin: 15px auto;
+  border-radius: 16px;
+}

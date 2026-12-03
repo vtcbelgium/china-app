@@ -1,0 +1,1 @@
+Original stylized zodiac SVGs and animated weather GIFs created for China App. PNG stills are included for reduced motion. Copy the assets folder into public/. No third-party artwork or runtime CDN required.
